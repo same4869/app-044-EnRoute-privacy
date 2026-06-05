@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神游万里 EnRoute · 隐私政策</title>
+    <meta name="description" content="神游万里 EnRoute iOS 应用隐私政策。我们收集得很少，卖得更少。">
+    <style>
+        :root {
+            --primary: #ffb833;
+            --primary-deep: #e08a1a;
+            --accent: #3fbfa0;
+            --warm: #f58f6e;
+            --bg: #faf7f2;
+            --card-bg: #ffffff;
+            --text-title: #1a1a1a;
+            --text-body: #2a2a2a;
+            --text-caption: #6b6b6b;
+            --text-tertiary: #999999;
+            --border: rgba(0, 0, 0, 0.08);
+            --radius: 14px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+                         "Microsoft YaHei", "Segoe UI", sans-serif;
+            background: var(--bg);
+            color: var(--text-body);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        /* Hero */
+        .hero {
+            margin-bottom: 36px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--border);
+        }
+        .hero-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-family: Georgia, "Songti SC", "STSong", serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--text-title);
+            margin-bottom: 12px;
+        }
+        .hero-icon {
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-deep));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+        }
+        .hero-subtitle {
+            font-size: 15px;
+            color: var(--text-caption);
+            line-height: 1.7;
+        }
+        .hero-meta {
+            margin-top: 16px;
+            font-size: 12px;
+            color: var(--text-tertiary);
+        }
+        .hero-meta a {
+            color: var(--primary-deep);
+            text-decoration: none;
+        }
+
+        /* Card */
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 24px;
+            margin-bottom: 16px;
+        }
+
+        h2 {
+            font-family: Georgia, "Songti SC", "STSong", serif;
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-title);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        h2::before {
+            content: "";
+            display: inline-block;
+            width: 4px;
+            height: 16px;
+            background: var(--primary-deep);
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-title);
+            margin-top: 12px;
+            margin-bottom: 4px;
+        }
+
+        p {
+            font-size: 14px;
+            color: var(--text-body);
+            margin-bottom: 12px;
+        }
+        p.detail {
+            font-size: 13px;
+            color: var(--text-caption);
+            margin-bottom: 16px;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 12px;
+        }
+        ul li {
+            position: relative;
+            padding-left: 16px;
+            font-size: 14px;
+            color: var(--text-body);
+            margin-bottom: 8px;
+            line-height: 1.65;
+        }
+        ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 9px;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: var(--primary);
+        }
+        ul.exclude li::before {
+            background: #d44;
+        }
+
+        /* Email box */
+        .contact-card {
+            background: linear-gradient(135deg,
+                rgba(255, 184, 51, 0.08),
+                rgba(255, 184, 51, 0.02));
+            border: 1px solid rgba(255, 184, 51, 0.25);
+        }
+        .email {
+            font-family: SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+            font-size: 15px;
+            color: var(--primary-deep);
+            font-weight: 600;
+            display: inline-block;
+            padding: 6px 12px;
+            background: rgba(255, 184, 51, 0.12);
+            border-radius: 6px;
+            text-decoration: none;
+            margin-top: 4px;
+        }
+        .email:hover {
+            background: rgba(255, 184, 51, 0.2);
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-tertiary);
+        }
+        footer a {
+            color: var(--primary-deep);
+            text-decoration: none;
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            .container { padding: 24px 16px 60px; }
+            .hero-title { font-size: 22px; }
+            .card { padding: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header class="hero">
+            <div class="hero-title">
+                <span class="hero-icon">🔒</span>
+                <span>神游万里 EnRoute · 隐私政策</span>
+            </div>
+            <p class="hero-subtitle">
+                神游万里是一款离线优先的桌面陪伴应用。我们收集得很少,卖得更少。
+                这一页用最直白的话告诉你「收什么 / 不收什么 / 谁能看到」。
+            </p>
+            <p class="hero-meta">
+                生效日期:2026 年 6 月 · 最后更新:2026 年 6 月
+            </p>
+        </header>
+
+        <!-- 我们的承诺 -->
+        <section class="card">
+            <h2>我们的承诺</h2>
+            <ul>
+                <li><strong>不要账号</strong> — 你不需要注册任何东西就能用全部功能。</li>
+                <li><strong>不接广告</strong> — App 内零广告 / 零追踪 SDK / 零行为分析。</li>
+                <li><strong>不卖数据</strong> — 你的旅程记录只属于你。</li>
+                <li><strong>不收真实位置</strong> — 车辆是虚拟的,跑的是预设路线,不需要你手机的 GPS。</li>
+            </ul>
+        </section>
+
+        <!-- 我们收集这些 -->
+        <section class="card">
+            <h2>我们收集这些</h2>
+            <p class="detail">以下数据用于让 App 在你的设备上正常运行,以及在你启用 iCloud 时跨设备同步。</p>
+
+            <h3>巡航进度</h3>
+            <p>已跑里程 / 时长 / 解锁的驿站,只存在你的设备和你自己的 iCloud 私有库。</p>
+
+            <h3>明信片</h3>
+            <p>完成路线 / 经过驿站时自动生成的图,同上,只在你自己的 iCloud 私有库。</p>
+
+            <h3>成就 / 等级 / 称号</h3>
+            <p>解锁记录,跟着 iCloud 跨设备同步。</p>
+
+            <h3>用户偏好</h3>
+            <p>弹窗时长 / HUD 主题 / 路线样式 / 天气偏好 / 是否震动等设置项,只在本设备。</p>
+
+            <h3>订阅状态</h3>
+            <p>如果你订阅了神游万里 PRO,Apple 给我们一个"是不是 PRO"的状态码,我们存下来缓存判定。
+                我们看不到你的支付信息、Apple ID 或银行卡号 — 那些都在 Apple StoreKit 内部处理。</p>
+        </section>
+
+        <!-- 我们不收集这些 -->
+        <section class="card">
+            <h2>我们不收集这些</h2>
+            <ul class="exclude">
+                <li>姓名 / 邮箱 / 手机号 / 任何账号信息</li>
+                <li>你的真实地理位置 / GPS</li>
+                <li>通讯录 / 相册 / 相机 / 麦克风 / 健康数据</li>
+                <li>设备唯一标识符(IDFA / IDFV)</li>
+                <li>App 使用行为分析(打开次数 / 按钮点击 / 停留时长 等)</li>
+                <li>浏览 / 输入历史</li>
+                <li>第三方 Cookie / 任何形式的跨应用追踪</li>
+            </ul>
+        </section>
+
+        <!-- 数据存哪里 -->
+        <section class="card">
+            <h2>数据存在哪里</h2>
+
+            <h3>你的设备</h3>
+            <p>巡航进度 / 偏好设置 / 路线进度本地存,断网也能用。</p>
+
+            <h3>你的 iCloud 私有库(可选)</h3>
+            <p>明信片 / 成就 / 等级跨设备同步。这是 Apple 的 CloudKit 私有库 —
+                <strong>我们看不到内容,Apple 也不主动看</strong>(端到端 Apple 标准)。
+                可在 系统 设置 → Apple ID → iCloud → 神游万里 关闭。</p>
+
+            <h3>Apple 服务器(WeatherKit,可选)</h3>
+            <p>如果你启用了"真实天气"偏好,App 会把车辆的虚拟位置发给 Apple WeatherKit 查天气。
+                我们不经手该数据,Apple 处理后即扔。可在 App 内 设置 → 天气偏好 关闭,
+                选择"拟真情境"或"永远好天气"则完全不调用 WeatherKit。</p>
+
+            <h3>App Store(订阅交易)</h3>
+            <p>订阅 / 续订 / 退款都走 Apple 标准流程,我们只接收订阅状态码。</p>
+        </section>
+
+        <!-- 外部链接 -->
+        <section class="card">
+            <h2>外部链接</h2>
+            <p class="detail">App 内某些功能会跳转到外部应用或网页,这不是数据共享,只是你点了一个 URL:</p>
+
+            <h3>POI 详情</h3>
+            <p>可选跳到小红书 / 大众点评 / 高德地图 / 百度地图等查看景点详情。
+                我们不传你任何数据给它们,只打开一个搜索 URL,后续行为发生在那些 App 内。</p>
+
+            <h3>AI 问答</h3>
+            <p>可选跳到豆包 / 元宝 / DeepSeek / 通义 / ChatGPT / Gemini 等。同上,仅 URL 跳转,
+                你的提问内容不经过我们的服务器。</p>
+
+            <h3>App Store / 开发者主页</h3>
+            <p>「了解 PRO」「开发者其他作品」「分享卡片中的 QR 码」 等入口跳转 Apple 商店。</p>
+
+            <p style="margin-top: 16px; font-size: 12px; color: var(--text-tertiary); padding: 10px; background: rgba(0,0,0,0.03); border-radius: 8px;">
+                <strong>说明:</strong>我们与上述第三方应用 / 服务无任何关联,仅作为用户可选的快速访问入口。
+                它们各自的数据使用受其自身隐私政策约束,我们对此不承担责任。
+            </p>
+        </section>
+
+        <!-- 你可以这样做 -->
+        <section class="card">
+            <h2>你的控制权</h2>
+
+            <h3>重置路线进度</h3>
+            <p>App 设置 → 数据 → 重置所有路线进度。账号层数据(等级/成就/累计里程)保留。</p>
+
+            <h3>关闭 iCloud 同步</h3>
+            <p>系统 设置 → Apple ID → iCloud → 神游万里 关掉,改为仅本机存储。
+                已经同步到 iCloud 的数据可在 系统 设置 → Apple ID → 管理账户存储 删除。</p>
+
+            <h3>关闭真实天气</h3>
+            <p>App 设置 → 天气偏好 → 拟真情境 / 永远好天气。从此 App 不再调用 WeatherKit。</p>
+
+            <h3>完全卸载</h3>
+            <p>卸载神游万里 → 本机数据全清;iCloud 数据可在 系统 设置 → Apple ID → 管理账户存储 删除。</p>
+        </section>
+
+        <!-- 儿童使用 -->
+        <section class="card">
+            <h2>儿童使用</h2>
+            <p>神游万里适合所有年龄段,内容以风景 / 文化 / 路线为主,不含暴力 / 不当内容。
+                我们不针对 13 岁以下儿童收集任何信息(实际上,我们对所有年龄都不收集个人信息)。
+                家长可使用 iOS 屏幕使用时间功能限制使用时长。</p>
+        </section>
+
+        <!-- 政策更新 -->
+        <section class="card">
+            <h2>政策更新</h2>
+            <p>当本政策有重大变化时,我们会通过 App 内通知告知你,并更新本页底部的"最后更新"日期。
+                如果你不同意更新后的政策,可以选择停止使用 App。继续使用即视为接受新政策。</p>
+        </section>
+
+        <!-- 联系我们 -->
+        <section class="card contact-card">
+            <h2>联系我们</h2>
+            <p>有问题、建议或希望行使你的数据权利,请发邮件:</p>
+            <a href="mailto:same4869@126.com" class="email">same4869@126.com</a>
+            <p style="margin-top: 12px; font-size: 12px; color: var(--text-caption);">
+                我们一般在 1-3 个工作日内回复。
+            </p>
+        </section>
+
+        <footer>
+            <p>
+                <a href="https://apps.apple.com/cn/developer/id1873842519">神游万里 EnRoute</a> ·
+                独立开发者作品 · 中国大陆
+            </p>
+            <p style="margin-top: 6px;">© 2026 神游万里 · All rights reserved</p>
+        </footer>
+
+    </div>
+</body>
+</html>
